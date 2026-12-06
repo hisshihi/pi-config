@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "marketplaces": {
+    "claude-plugins-official": {
+      "source": "anthropics/claude-plugins-official"
+    },
+    "goland-claude-marketplace": {
+      "source": "JetBrains/go-modern-guidelines"
+    }
+  },
+  "plugins": {
+    "modern-go-guidelines@goland-claude-marketplace": {}
+  }
+}

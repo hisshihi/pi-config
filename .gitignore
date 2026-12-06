@@ -1,0 +1,22 @@
+# По умолчанию исключаем всё, включая сессии, авторизацию и кэши.
+/*
+
+# Переносимые настройки Pi.
+!/.gitignore
+!/settings.json
+!/models.json
+!/open-tui.json
+!/web-search.json
+!/claude-plugins.json
+
+# Только проверенное локальное расширение.
+!/extensions/
+/extensions/*
+!/extensions/routerhub-balance.ts
+
+# Манифесты зависимостей без установленных пакетов.
+!/npm/
+/npm/*
+!/npm/.gitignore
+!/npm/package.json
+!/npm/package-lock.json
