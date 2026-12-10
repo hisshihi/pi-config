@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.9.0",
   "defaultProvider": "routerhub-responses",
   "defaultModel": "gpt-6.2-sol",
   "packages": [
@@ -12,9 +12,9 @@
     "npm:@juicesharp/rpiv-ask-user-question"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-claude-marketplace\",\"scope\":\"user\"}": "0.23.0",
+    "{\"source\":\"npm:pi-claude-marketplace\",\"scope\":\"user\"}": "0.24.0",
     "{\"source\":\"npm:pi-lsp-extension\",\"scope\":\"user\"}": "1.4.0",
-    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.64.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.65.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.9",
     "{\"source\":\"npm:@tian.zuo/pi-rex\",\"scope\":\"user\"}": "0.5.0",
