@@ -1,7 +1,7 @@
 {
-  "lastChangelogVersion": "1.9.0",
-  "defaultProvider": "routerhub-responses",
-  "defaultModel": "gpt-6.2-sol",
+  "lastChangelogVersion": "1.9.1",
+  "defaultProvider": "routerhub-chat",
+  "defaultModel": "deepseek-v4.1-flash-1017",
   "packages": [
     "npm:pi-claude-marketplace",
     "npm:pi-lsp-extension",
@@ -9,15 +9,18 @@
     "npm:pi-subagents",
     "npm:pi-web-access",
     "npm:cc-safety-net",
-    "npm:@juicesharp/rpiv-ask-user-question"
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-context-prune"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-claude-marketplace\",\"scope\":\"user\"}": "0.24.0",
     "{\"source\":\"npm:pi-lsp-extension\",\"scope\":\"user\"}": "1.4.0",
-    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.65.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.66.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.9",
     "{\"source\":\"npm:@tian.zuo/pi-rex\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
-  }
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:@alexeiled/pi-model-router\",\"scope\":\"user\"}": "0.25.0"
+  },
+  "radiusIntroShown": true
 }

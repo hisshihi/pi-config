@@ -3,9 +3,10 @@
   "private": true,
   "dependencies": {
     "@juicesharp/rpiv-ask-user-question": "^2.16.0",
-    "@narumitw/pi-plan-mode": "^0.65.0",
-    "cc-safety-net": "^2.9.2",
+    "@narumitw/pi-plan-mode": "^0.66.0",
+    "cc-safety-net": "^2.9.4",
     "pi-claude-marketplace": "^0.24.0",
+    "pi-context-prune": "^3.2.1",
     "pi-lsp-extension": "^1.4.0",
     "pi-subagents": "^0.90.0",
     "pi-web-access": "^0.48.0"
